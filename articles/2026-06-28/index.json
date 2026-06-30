@@ -1,0 +1,26 @@
+[
+  {
+    "category": "go",
+    "file": "articles/2026-06-28/01-open-source-maintainership-in-the-age-of-ai.md",
+    "source": "rss",
+    "summary": "本文围绕「Open source maintainership in the age of AI」展开技术解读，所属分类为 go。AI has really changed the game around software development.\nMore people are leveraging AI than ever to contribute patches to projects they use.\nTo me, this is a good thing as more folks will contribute patches rather than fork or not fix them.\nThe main problem is that AI has made generating code fas...。文章从背景与核心概念入手，梳理关键技术要点与常见实践场景，并给出可落地的操作建议与延伸阅读方向，帮助读者快速把握话题价值并在实际工作中参考应用。",
+    "title": "Open source maintainership in the age of AI：实战解读与最佳实践",
+    "url": "https://kubernetes.io/blog/2026/06/26/open-source-maintainership-in-the-age-of-ai/"
+  },
+  {
+    "category": "it",
+    "file": "articles/2026-06-28/02-amd-strix-halo-rdma-cluster-setup-guide.md",
+    "source": "hackernews",
+    "summary": "本文围绕「AMD Strix Halo RDMA Cluster Setup Guide」展开技术解读，所属分类为 it。结合社区讨论与官方资料进行梳理。文章从背景与核心概念入手，梳理关键技术要点与常见实践场景，并给出可落地的操作建议与延伸阅读方向，帮助读者快速把握话题价值并在实际工作中参考应用。",
+    "title": "AMD Strix Halo RDMA Cluster Setup Guide：实战解读与最佳实践",
+    "url": "https://github.com/kyuz0/amd-strix-halo-vllm-toolboxes/blob/main/rdma_cluster/setup_guide.md"
+  },
+  {
+    "category": "server",
+    "file": "articles/2026-06-28/03-introducing-the-cluster-api-plugin-for-headlamp.md",
+    "source": "rss",
+    "summary": "本文围绕「Introducing the Cluster API plugin for Headlamp」展开技术解读，所属分类为 server。Headlamp is an open-source, extensible Kubernetes SIG UI\nproject designed to let you explore, manage, and debug cluster resources directly\nfrom a browser.\nCluster API (CAPI) is a Kubernetes sub-project\nthat brings declarative, Kubernetes-style APIs to cluster lifecycle management. It\nlets platform t...。文章从背景与核心概念入手，梳理关键技术要点与常见实践场景，并给出可落地的操作建议与延伸阅读方向，帮助读者快速把握话题价值并在实际工作中参考应用。",
+    "title": "Introducing the Cluster API plugin for Headlamp：实战解读与最佳实践",
+    "url": "https://kubernetes.io/blog/2026/06/25/headlamp-cluster-api-plugin/"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "schedule": "0 8 * * *",
+  "articles_per_day": 3,
+  "output_dir": "./articles",
+  "history_file": "./data/history.json",
+  "prompts_dir": "./prompts",
+  "fallback_topics": "./topics/fallback.json",
+  "dedupe_days": 30,
+  "diversity": true,
+  "llm": {
+    "provider": "deepseek",
+    "api_key": "",
+    "base_url": "",
+    "model": "deepseek-chat",
+    "max_tokens": 4096
+  },
+  "categories": ["go", "linux", "server", "storage", "web3", "github", "it"],
+  "category_weights": {
+    "go": 1.2,
+    "linux": 1.1,
+    "server": 1.0,
+    "storage": 1.0,
+    "web3": 1.15,
+    "github": 1.0,
+    "it": 0.9
+  }
+}

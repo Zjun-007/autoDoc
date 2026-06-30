@@ -1,0 +1,23 @@
+[
+  {
+    "category": "server",
+    "file": "articles/2026-06-27/01-previewing-gpt-5-6-sol-a-next-generation-model.md",
+    "source": "hackernews",
+    "title": "Previewing GPT‑5.6 Sol: a next-generation model：实战解读与最佳实践",
+    "url": "https://openai.com/index/previewing-gpt-5-6-sol/"
+  },
+  {
+    "category": "it",
+    "file": "articles/2026-06-27/02-dspark-speculative-decoding-accelerates-llm-inference-pdf.md",
+    "source": "hackernews",
+    "title": "DSpark: Speculative decoding accelerates LLM inference [pdf]：实战解读与最佳实践",
+    "url": "https://github.com/deepseek-ai/DeepSpec/blob/main/DSpark_paper.pdf"
+  },
+  {
+    "category": "github",
+    "file": "articles/2026-06-27/03-sponsors-explore.md",
+    "source": "github",
+    "title": "sponsors/explore：实战解读与最佳实践",
+    "url": "https://github.com/sponsors/explore"
+  }
+]
