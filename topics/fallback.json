@@ -7,46 +7,46 @@
       "category": "go"
     },
     {
-      "title": "Linux systemd 服务保活与自动重启配置",
-      "url": "https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html",
-      "summary": "通过 systemd unit 配置 Restart 策略，提升服务可用性。",
-      "category": "linux"
-    },
-    {
-      "title": "Kubernetes 持久化存储 PV/PVC 入门",
-      "url": "https://kubernetes.io/docs/concepts/storage/persistent-volumes/",
-      "summary": "理解 PV、PVC、StorageClass 的关系与常见部署模式。",
-      "category": "storage"
+      "title": "用 Go 编写以太坊 JSON-RPC 客户端调用合约",
+      "url": "https://geth.ethereum.org/docs/developers/dapp-developer/native",
+      "summary": "通过 go-ethereum 连接节点、编码 ABI 并读写链上合约状态。",
+      "category": "go"
     },
     {
       "title": "Solidity 智能合约重入攻击防护",
       "url": "https://docs.soliditylang.org/en/latest/security-considerations.html",
       "summary": "使用 checks-effects-interactions 模式与 ReentrancyGuard 防止重入。",
+      "category": "solidity"
+    },
+    {
+      "title": "Foundry 测试与 fuzzing 提升合约质量",
+      "url": "https://book.getfoundry.sh/forge/tests",
+      "summary": "用 forge test、invariant 与 fuzz 覆盖关键合约路径。",
+      "category": "solidity"
+    },
+    {
+      "title": "ERC-20 智能合约标准实现要点",
+      "url": "https://eips.ethereum.org/EIPS/eip-20",
+      "summary": "理解 transfer、approve、allowance 与常见安全陷阱。",
+      "category": "smart-contract"
+    },
+    {
+      "title": "OpenZeppelin 合约库升级与代理模式",
+      "url": "https://docs.openzeppelin.com/upgrades-plugins/1.x/proxies",
+      "summary": "透明代理与 UUPS 的差异、存储布局与升级安全检查。",
+      "category": "smart-contract"
+    },
+    {
+      "title": "Web3 前端用 viem 与 wagmi 连接钱包",
+      "url": "https://viem.sh/",
+      "summary": "类型安全的以太坊客户端与 React hooks 集成实践。",
       "category": "web3"
     },
     {
-      "title": "GitHub Actions 多环境 CI/CD 流水线设计",
-      "url": "https://docs.github.com/en/actions",
-      "summary": "矩阵构建、环境密钥与部署门禁的最佳实践。",
-      "category": "github"
-    },
-    {
-      "title": "Nginx 反向代理与负载均衡生产配置",
-      "url": "https://nginx.org/en/docs/http/load_balancing.html",
-      "summary": "upstream、health check 与 TLS 终结的配置要点。",
-      "category": "server"
-    },
-    {
-      "title": "Redis 持久化 RDB 与 AOF 选型指南",
-      "url": "https://redis.io/docs/management/persistence/",
-      "summary": "对比 RDB/AOF 的 durability 与性能 trade-off。",
-      "category": "storage"
-    },
-    {
-      "title": "云原生可观测性：日志、指标、链路追踪",
-      "url": "https://opentelemetry.io/docs/",
-      "summary": "OpenTelemetry 统一采集 traces/metrics/logs 的落地路径。",
-      "category": "server"
+      "title": "以太坊 Layer2 Rollup 原理与选型",
+      "url": "https://ethereum.org/en/layer-2/",
+      "summary": "Optimistic 与 ZK Rollup 的信任模型、费用与开发体验对比。",
+      "category": "blockchain"
     }
   ]
 }

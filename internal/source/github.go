@@ -18,7 +18,7 @@ type GitHubTrendingFetcher struct {
 func NewGitHubTrendingFetcher() *GitHubTrendingFetcher {
 	return &GitHubTrendingFetcher{
 		HTTPClient: &http.Client{Timeout: 30 * time.Second},
-		Languages:  []string{"go", "rust", "shell"},
+		Languages:  []string{"go", "solidity"},
 	}
 }
 

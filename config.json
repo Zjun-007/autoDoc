@@ -14,14 +14,12 @@
     "model": "deepseek-chat",
     "max_tokens": 4096
   },
-  "categories": ["go", "linux", "server", "storage", "web3", "github", "it"],
+  "categories": ["go", "smart-contract", "solidity", "web3", "blockchain"],
   "category_weights": {
     "go": 1.2,
-    "linux": 1.1,
-    "server": 1.0,
-    "storage": 1.0,
+    "smart-contract": 1.2,
+    "solidity": 1.15,
     "web3": 1.15,
-    "github": 1.0,
-    "it": 0.9
+    "blockchain": 1.1
   }
 }

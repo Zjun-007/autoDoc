@@ -3,7 +3,7 @@
 ## 目标
 
 - **每天自动生成 3 篇**中文技术文章（Markdown）
-- **主题领域**：IT、服务器、存储、GitHub、Linux、Go、智能合约、Web3
+- **主题领域**：Go、智能合约、Solidity、Web3、区块链
 - **选题策略**：从热点源抓取 → 按关键词/分类过滤 → 去重 → 选 Top 3 → LLM 成文
 - **发布方式**：仅生成本地文件，**不自动发布**（人工复制到 CSDN/掘金）
 - **技术栈**：Go（标准库实现，无第三方依赖）
@@ -67,9 +67,9 @@ autoDoc/
 
 | 来源 | 接口 | 覆盖主题 |
 |------|------|----------|
-| GitHub Trending | 抓取 trending 页 | Go、开源 |
-| Hacker News | Firebase API | IT、服务器 |
-| RSS | go.dev、Cloudflare、K8s | Go、云原生 |
+| GitHub Trending | 抓取 trending 页 | Go、Solidity |
+| Hacker News | Firebase API | 按关键词过滤到目标领域 |
+| RSS | go.dev、ethereum.org、soliditylang | Go、以太坊、Solidity |
 
 远程源不可用时自动降级到 `topics/fallback.json`。
 

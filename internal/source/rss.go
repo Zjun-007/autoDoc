@@ -11,8 +11,8 @@ import (
 
 var defaultFeeds = []string{
 	"https://go.dev/blog/.feed",
-	"https://blog.cloudflare.com/rss/",
-	"https://kubernetes.io/feed.xml",
+	"https://blog.ethereum.org/en/feed.xml",
+	"https://soliditylang.org/feed.xml",
 }
 
 type RSSFetcher struct {

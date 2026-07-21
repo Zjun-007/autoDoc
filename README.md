@@ -5,8 +5,8 @@
 ## 功能
 
 - 每日生成 3 篇技术文章（可配置）
-- 主题：IT、服务器、存储、GitHub、Linux、Go、智能合约、Web3
-- 热点源：Hacker News、GitHub Trending、RSS
+- 主题：Go、智能合约、Solidity、Web3、区块链
+- 热点源：Hacker News、GitHub Trending（Go/Solidity）、RSS（go.dev / ethereum / solidity）
 - 去重：30 天内已写话题不再重复
 - 多样性：优先选择不同分类
 - 无 API Key 时生成占位草稿（便于离线调试）
@@ -51,7 +51,7 @@ go build -o autodoc ./cmd/autodoc/
 ```
 articles/2026-06-25/
 ├── 01-go-xxx.md
-├── 02-linux-xxx.md
+├── 02-solidity-xxx.md
 ├── 03-web3-xxx.md
 └── index.json
 ```

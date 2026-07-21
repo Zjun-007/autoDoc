@@ -39,10 +39,10 @@ func Default() *Config {
 		FallbackTopics: "./topics/fallback.json",
 		DedupeDays:     30,
 		Diversity:      true,
-		Categories:     []string{"go", "linux", "server", "storage", "web3", "github", "it"},
+		Categories: []string{"go", "smart-contract", "solidity", "web3", "blockchain"},
 		CategoryWeights: map[string]float64{
-			"go": 1.2, "linux": 1.1, "server": 1.0, "storage": 1.0,
-			"web3": 1.15, "github": 1.0, "it": 0.9,
+			"go": 1.2, "smart-contract": 1.2, "solidity": 1.15,
+			"web3": 1.15, "blockchain": 1.1,
 		},
 		LLM: LLMConfig{
 			Provider:  "deepseek",
