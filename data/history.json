@@ -90,6 +90,48 @@
       "category": "server",
       "file_path": "articles/2026-06-28/03-introducing-the-cluster-api-plugin-for-headlamp.md",
       "written_at": "2026-06-28T20:50:19.646575811+08:00"
+    },
+    {
+      "title": "Running Doom on Our Custom CPU and Going Viral：实战解读与最佳实践",
+      "url": "https://www.armaangomes.com/blogs/doom/",
+      "category": "go",
+      "file_path": "articles/2026-07-21/01-running-doom-on-our-custom-cpu-and-going-viral.md",
+      "written_at": "2026-07-21T16:00:18.583595453+08:00"
+    },
+    {
+      "title": "Who's afraid of Chinese models?：实战解读与最佳实践",
+      "url": "https://stratechery.com/2026/whos-afraid-of-chinese-models/",
+      "category": "it",
+      "file_path": "articles/2026-07-21/02-who-s-afraid-of-chinese-models.md",
+      "written_at": "2026-07-21T16:00:18.583595453+08:00"
+    },
+    {
+      "title": "Linux kernel will support $ORIGIN, sort of：实战解读与最佳实践",
+      "url": "https://fzakaria.com/2026/07/20/linux-kernel-will-support-origin-sort-of",
+      "category": "linux",
+      "file_path": "articles/2026-07-21/03-linux-kernel-will-support-origin-sort-of.md",
+      "written_at": "2026-07-21T16:00:18.583595453+08:00"
+    },
+    {
+      "title": "Kimi Work：实战解读与最佳实践",
+      "url": "https://www.kimi.com/products/kimi-work",
+      "category": "it",
+      "file_path": "articles/2026-07-21/01-kimi-work.md",
+      "written_at": "2026-07-21T16:04:22.67344845+08:00"
+    },
+    {
+      "title": "Show HN: Ex Situ – Open-source spatial index of displaced cultural artifacts：实战解读与最佳实践",
+      "url": "https://exsitu.app/map",
+      "category": "go",
+      "file_path": "articles/2026-07-21/02-show-hn-ex-situ-open-source-spatial-index-of-displaced-cultu.md",
+      "written_at": "2026-07-21T16:04:22.67344845+08:00"
+    },
+    {
+      "title": "Agent-Field/agentfield：实战解读与最佳实践",
+      "url": "https://github.com/Agent-Field/agentfield",
+      "category": "github",
+      "file_path": "articles/2026-07-21/03-agent-field-agentfield.md",
+      "written_at": "2026-07-21T16:04:22.67344845+08:00"
     }
   ]
 }
